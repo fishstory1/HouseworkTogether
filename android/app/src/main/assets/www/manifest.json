@@ -1,0 +1,24 @@
+{
+  "name": "家务消消乐 · 暖心家庭消除协作",
+  "short_name": "家务消消乐",
+  "description": "离线优先、去焦虑正向激励的家庭家务消消乐协作应用（V1.0）",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F3FAF8",
+  "theme_color": "#1E9B78",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

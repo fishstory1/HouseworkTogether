@@ -246,7 +246,7 @@ public class MainActivity extends AppCompatActivity {
 
     private void shareBytesFile(String rawName, byte[] data, String mimeType) {
         String safeName = (rawName == null || rawName.trim().isEmpty()) ? "family-chore-export.txt"
-                : rawName.replaceAll("[^a-zA-Z0-9._\-\u4e00-\u9fa5]", "_");
+                                : rawName.replaceAll("[^a-zA-Z0-9._\\-\u4e00-\u9fa5]", "_");
         try {
             File dir = new File(getCacheDir(), "shared");
             if (!dir.exists() && !dir.mkdirs()) {
